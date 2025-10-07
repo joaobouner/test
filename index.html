@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio de Maria Silva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="topo">
+    <div class="container header__content">
+      <a class="logo" href="#topo" aria-label="Voltar ao topo">MS</a>
+      <nav class="nav" aria-label="Principal">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav__list" id="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Alternar tema">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="apresentacao">
+      <div class="container hero__content">
+        <div>
+          <p class="hero__tag">Product Designer &amp; UX Researcher</p>
+          <h1 id="apresentacao">Olá, eu sou a Maria Silva</h1>
+          <p class="hero__description">
+            Designer multidisciplinar com foco em criar experiências digitais centradas nas pessoas.
+            Transformo insights em produtos intuitivos e alinhados aos objetivos de negócio.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="#projetos">Ver projetos</a>
+            <a class="btn btn--outline" href="mailto:contato@mariasilva.com">Entrar em contato</a>
+          </div>
+          <ul class="hero__social" aria-label="Redes sociais">
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble</a></li>
+            <li><a href="https://behance.net" target="_blank" rel="noopener">Behance</a></li>
+          </ul>
+        </div>
+        <div class="hero__image" aria-hidden="true">
+          <div class="hero__portrait">
+            <span>Maria Silva</span>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#sobre" aria-label="Rolar para a próxima seção">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section section--accent" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Sobre</span>
+          <h2 id="titulo-sobre">Construindo experiências memoráveis</h2>
+        </div>
+        <div class="about">
+          <p>
+            Tenho mais de 6 anos de experiência em design de produtos digitais, atuando em todas as etapas
+            do processo: pesquisa com usuários, definição de estratégias de produto, prototipação e testes de usabilidade.
+            Minha abordagem combina empatia, pensamento analítico e atenção ao detalhe para criar soluções completas.
+          </p>
+          <p>
+            Ao longo da minha trajetória colaborei com startups e grandes empresas dos setores financeiro,
+            educacional e saúde. Acredito em processos colaborativos e na construção de produtos sustentáveis,
+            inclusivos e baseados em dados.
+          </p>
+          <div class="about__highlights">
+            <article>
+              <h3>Pesquisa orientada</h3>
+              <p>Utilizo metodologias quantitativas e qualitativas para alinhar decisões a necessidades reais.</p>
+            </article>
+            <article>
+              <h3>Design estratégico</h3>
+              <p>Conecto visão de negócio com a experiência do usuário para gerar impacto mensurável.</p>
+            </article>
+            <article>
+              <h3>Entrega contínua</h3>
+              <p>Facilito sprints, prototipos e testes iterativos para manter o ritmo de inovação constante.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia" aria-labelledby="titulo-experiencia">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Experiência</span>
+          <h2 id="titulo-experiencia">Jornadas profissionais</h2>
+        </div>
+        <div class="timeline" role="list">
+          <article class="timeline__item" role="listitem">
+            <div class="timeline__date">2021 — Atual</div>
+            <div class="timeline__content">
+              <h3>Lead Product Designer · InovaTech</h3>
+              <p>
+                Lidero a estratégia de design para produtos B2B, conduzindo pesquisas globais e a evolução
+                de uma design system acessível utilizado por mais de 40 squads.
+              </p>
+              <ul>
+                <li>Implantação de processos de discovery contínuo.</li>
+                <li>Mentoria para um time multidisciplinar de 8 designers.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline__item" role="listitem">
+            <div class="timeline__date">2018 — 2021</div>
+            <div class="timeline__content">
+              <h3>Product Designer · NextLearn</h3>
+              <p>
+                Responsável por mapear jornadas educacionais, traduzindo dados de engajamento em experiências
+                personalizadas para mais de 200 mil estudantes.
+              </p>
+              <ul>
+                <li>Redução de 35% no churn através de melhorias no onboarding.</li>
+                <li>Criação de guias de estilo e componente para squads ágeis.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline__item" role="listitem">
+            <div class="timeline__date">2016 — 2018</div>
+            <div class="timeline__content">
+              <h3>UX/UI Designer · Saude+</h3>
+              <p>
+                Concepção de apps mobile focados em telemedicina, com ênfase na acessibilidade e em fluxos
+                seguros de dados sensíveis.
+              </p>
+              <ul>
+                <li>Criação de biblioteca de componentes responsiva.</li>
+                <li>Coordenação de testes moderados com pacientes e médicos.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--accent" id="projetos" aria-labelledby="titulo-projetos">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Projetos</span>
+          <h2 id="titulo-projetos">Seleção de trabalhos</h2>
+        </div>
+        <div class="projects">
+          <article class="project-card">
+            <div class="project-card__badge">Case Study</div>
+            <h3>Plataforma de Insights Financeiros</h3>
+            <p>
+              Redesenho completo da plataforma de análise de investimentos da InovaTech com foco em dashboards personalizáveis
+              e recomendações baseadas em IA.
+            </p>
+            <ul>
+              <li>Pesquisa com +60 stakeholders</li>
+              <li>Design system modular em Figma</li>
+              <li>KPIs: +48% em retenção mensal</li>
+            </ul>
+            <a class="project-card__link" href="https://www.figma.com" target="_blank" rel="noopener">Ver estudo completo</a>
+          </article>
+          <article class="project-card">
+            <div class="project-card__badge">UX Research</div>
+            <h3>Programa de Acompanhamento Educacional</h3>
+            <p>
+              Condução de pesquisas etnográficas e quantitativas para mapear dores de estudantes de EAD
+              e priorizar funcionalidades para roadmap semestral.
+            </p>
+            <ul>
+              <li>Métodos: entrevistas em profundidade, card sorting</li>
+              <li>Framework de priorização baseado em impacto x esforço</li>
+              <li>KPIs: +25% NPS, +15% conclusão de cursos</li>
+            </ul>
+            <a class="project-card__link" href="https://www.notion.so" target="_blank" rel="noopener">Ver pesquisa</a>
+          </article>
+          <article class="project-card">
+            <div class="project-card__badge">Product Strategy</div>
+            <h3>Aplicativo de Bem-estar Corporativo</h3>
+            <p>
+              Estratégia de lançamento para app mobile com foco em saúde mental e engajamento de colaboradores,
+              integrando métricas de RH em tempo real.
+            </p>
+            <ul>
+              <li>Roadmap de 12 meses com OKRs definidos</li>
+              <li>Prototipação de fluxos críticos e testes de usabilidade</li>
+              <li>KPIs: +40% adesão aos programas de bem-estar</li>
+            </ul>
+            <a class="project-card__link" href="https://www.miro.com" target="_blank" rel="noopener">Ver estratégia</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="habilidades" aria-labelledby="titulo-habilidades">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Habilidades</span>
+          <h2 id="titulo-habilidades">Ferramentas e competências</h2>
+        </div>
+        <div class="skills-grid">
+          <article>
+            <h3>Pesquisa &amp; Estratégia</h3>
+            <ul>
+              <li>Discovery contínuo</li>
+              <li>Testes de usabilidade</li>
+              <li>Mapas de jornada</li>
+              <li>Métricas de produto</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Design &amp; Prototipação</h3>
+            <ul>
+              <li>Figma &amp; FigJam</li>
+              <li>Design systems</li>
+              <li>Prototipação interativa</li>
+              <li>Design responsivo</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Colaboração</h3>
+            <ul>
+              <li>Workshops facilitados</li>
+              <li>Design crits</li>
+              <li>Gestão de stakeholders</li>
+              <li>Comunicação visual</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Ferramentas</h3>
+            <ul>
+              <li>Notion &amp; Jira</li>
+              <li>Miro</li>
+              <li>Maze</li>
+              <li>Google Analytics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contato" aria-labelledby="titulo-contato">
+      <div class="container">
+        <div class="contact">
+          <div class="contact__info">
+            <span class="section__tag">Contato</span>
+            <h2 id="titulo-contato">Vamos criar algo incrível?</h2>
+            <p>
+              Estou disponível para novos desafios, consultorias e mentorias. Envie uma mensagem para conversarmos
+              sobre como posso contribuir com o seu próximo projeto.
+            </p>
+            <div class="contact__details">
+              <a href="mailto:contato@mariasilva.com">contato@mariasilva.com</a>
+              <a href="tel:+5511999999999">+55 11 99999-9999</a>
+            </div>
+          </div>
+          <form class="contact__form" aria-label="Formulário de contato" netlify>
+            <div class="form__group">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            </div>
+            <div class="form__group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como posso ajudar?" required></textarea>
+            </div>
+            <button class="btn" type="submit">Enviar mensagem</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>&copy; <span id="ano-atual"></span> Maria Silva. Todos os direitos reservados.</p>
+      <a href="#topo">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
